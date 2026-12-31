@@ -9,7 +9,7 @@ A responsive Flutter UI implementing a **Purchase breakup by year** card with a 
 ## Demo & Downloads
 
 - **Android APK**: [Download APK](https://drive.google.com/file/d/1Xx8KHA2kx4AepSSOTHtkPqM0gMfUWq7f/view?usp=drive_link)
-- **Screen Recording**: [Watch Demo Video](https://drive.google.com/file/d/1CBB4D9HCKMi1vMHQS2hPNWIvLvWdyCwm/view?usp=sharing)
+- **Screen Recording**: [Watch Demo Video](https://drive.google.com/file/d/1kWod72Dxz6ZEyNy7J79rnh0M6Ug2u3fh/view?usp=sharing)
 - **App Screenshot**: [View Screenshot](https://drive.google.com/file/d/1hLHs22yQJZFgec3VZnQpOsy7jKywCDan/view?usp=sharing)
 
 ## Features
