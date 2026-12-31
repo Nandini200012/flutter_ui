@@ -11,6 +11,7 @@ TextPainter buildChartLabelPainter(
     text: TextSpan(
       text: text,
       style: TextStyle(
+        fontFamily: 'Roboto',
         fontSize: fontSize,
         fontWeight: FontWeight.w500,
         color: const Color(0xFF222228),

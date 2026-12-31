@@ -4,7 +4,7 @@ A responsive Flutter UI implementing a **Purchase breakup by year** card with a 
 
 ## Screenshot
 
-![Purchase breakup by year](screenshots/home.jpg)
+![Purchase breakup by year](screenshots/home.png)
 
 ## Features
 
